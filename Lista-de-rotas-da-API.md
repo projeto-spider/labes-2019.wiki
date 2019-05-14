@@ -100,3 +100,27 @@
     - `GET /api/students/?isActive=1`
     - `GET /api/students/?isGraduating=0`
     - `GET /api/students/?course=cbcc&name=FE%&minCrg=6`
+  - `GET /api/documents/[studentID]`: retorna lista de documentos associados ao estudante
+    ```json
+    [
+        {
+            "id": 1,
+            "studentID": 1,
+            "type": 1,
+            "URL": "url/file1"
+        },
+        {
+            "id": 2,
+            "studentID": 1,
+            "type": 2,
+            "URL": "url/file2"
+        }
+    ]
+    ```
+  - `GET /api/documents/[invalid]`: retorna erro 400 e o json no seguinte formato
+    ```json
+    {
+        "code": "INVALID_PARAMS",
+        "param": "studentID"
+    }
+    ```
