@@ -73,13 +73,13 @@
   - Os filtros para busca de estudantes na API podem ser combinados, desde que utilizem os seguintes argumentos:
     ```json
     {
-      name
-      registrationNumber
-      minCrg
-      maxCrg
-      eqCrg
-      course
-      email
+      name:"Nome",
+      registrationNumber:"Matrícula",
+      minCrg:"Acima do crg informado",
+      maxCrg:"Abaixo do crg informado",
+      eqCrg: "Igual ao crg informado",
+      course: "Curso",
+      email: "E-mail"
       isFit
       isConcluding
       isActive
