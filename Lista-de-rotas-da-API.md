@@ -100,7 +100,7 @@
     - `GET /api/students/?isActive=1`
     - `GET /api/students/?isGraduating=0`
     - `GET /api/students/?course=cbcc&name=FE%&minCrg=6`
-  - `GET /api/documents/[studentID]`: retorna lista de documentos associados ao estudante
+  - `GET /api/students/[studentID]/documents`: retorna lista de documentos associados ao estudante
     ```json
     [
         {
@@ -117,7 +117,7 @@
         }
     ]
     ```
-  - `GET /api/documents/[invalid]`: retorna erro 400 e o json no seguinte formato
+  - `GET /api/students/[invalid]/documents`: retorna erro 400 e o json no seguinte formato
     ```json
     {
         "code": "INVALID_PARAMS",
