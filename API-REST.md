@@ -9,3 +9,9 @@ URL Base	|	Descrição
 ## Interfaces
 
 * [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+* [API: Cabeçalhos de Paginação](https://github.com/projeto-spider/labes-2019/wiki/API:-Cabe%C3%A7alhos-de-Pagina%C3%A7%C3%A3o)
+
+## Entidades
+
+* [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
+* [Student](https://github.com/projeto-spider/labes-2019/wiki/API:-Student)
