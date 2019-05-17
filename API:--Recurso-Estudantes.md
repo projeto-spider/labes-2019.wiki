@@ -8,7 +8,7 @@
 
 **Status:** 200
 
-**Corpo:** Array de [Student](#)
+**Corpo:** Array de [Student](https://github.com/projeto-spider/labes-2019/wiki/API:-Student)
 
 ## Ver estudante
 
@@ -24,4 +24,4 @@
 
 **Status:** 200
 
-**Corpo:** [Student](#)
+**Corpo:** [Student](https://github.com/projeto-spider/labes-2019/wiki/API:-Student)
