@@ -7,5 +7,5 @@ URL Base						| Descrição
 [/api/students](api-students)	| Estudantes
 
 [api-auth]: https://github.com/projeto-spider/labes-2019/wiki/API:--api-auth
-[api-users]: https://github.com/projeto-spider/labes-2019/wiki/API:--api-users
+[api-users]: https://github.com/projeto-spider/labes-2019/wiki/API:--Users
 [api-students]: https://github.com/projeto-spider/labes-2019/wiki/API:--api-students
