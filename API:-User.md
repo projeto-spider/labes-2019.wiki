@@ -6,5 +6,6 @@ Usuário da ferramente. Capaz de realizar login.
 
 Nome | Tipo | Descrição
 -|-|-
+id | Number | Identificador
 username | String | Nome de usuário
 email | String | Endereço de correio eletrônico
