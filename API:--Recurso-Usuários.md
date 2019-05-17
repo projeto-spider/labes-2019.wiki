@@ -8,7 +8,7 @@
 
 **Status:** 200
 
-**Corpo:** Array de [User](#)
+**Corpo:** Array de [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
 
 ## Ver usuário
 
@@ -24,4 +24,4 @@
 
 **Status:** 200
 
-**Corpo:** [User](#)
+**Corpo:** [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
