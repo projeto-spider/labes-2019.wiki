@@ -18,7 +18,10 @@
 
 **Status:** 200
 
-**Corpo:** [User](#)
+**Corpo:** 
+
+* `user`: [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
+* `token`: String
 
 ## Exceções
 
@@ -41,4 +44,4 @@ INVALID_CREDENTIALS | `username` ou `password` inválidos.
 
 **Status:** 200
 
-**Corpo:** [User](#)
+**Corpo:** [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
