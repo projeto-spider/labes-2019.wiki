@@ -4,11 +4,11 @@
 
 **URL:** `/api/students`
 
-## Implementa
+### Implementa
 
 * [API: Cabeçalhos de Paginação](https://github.com/projeto-spider/labes-2019/wiki/API:-Cabe%C3%A7alhos-de-Pagina%C3%A7%C3%A3o)
 
-## Query String
+### Query String
 
 Nome | Tipo | Descrição | Exemplos
 -|-|-|-
@@ -29,7 +29,7 @@ cancelled | Boolean | Busca por alunos cancelados | 0, 1
 prescribed | Boolean | Busca por alunos prescritos | 0, 1
 mailingList | [User#mailingList](https://github.com/projeto-spider/labes-2019/wiki/API:-User) | Busca por lista de email | 'active', 'graduating'...
 
-## Retorno
+### Retorno
 
 **Status:** 200
 
@@ -41,11 +41,11 @@ mailingList | [User#mailingList](https://github.com/projeto-spider/labes-2019/wi
 
 **URL:** `/api/students/:id`
 
-## Parâmetros do URL
+### Parâmetros do URL
 
 **`id`**: Chave primária do estudante.
 
-## Retorno
+### Retorno
 
 **Status:** 200
 
