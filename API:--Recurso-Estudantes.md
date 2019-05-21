@@ -50,3 +50,21 @@ mailingList | [User#mailingList](https://github.com/projeto-spider/labes-2019/wi
 **Status:** 200
 
 **Corpo:** [Student](https://github.com/projeto-spider/labes-2019/wiki/API:-Student)
+
+## Ordenar estudante
+
+**Método:** `GET`
+
+**URL:** `/api/students/?sort=parameter&order=disposition`
+
+### Parâmetros do URL
+
+**`parameter`**: name para ordenar pelo nome ou registrationNumber para ordenar pela matrícula.
+
+**`disposition`**: asc para ordenar no sentido crescente ou desc para ordenar no sentido decrescente.
+
+### Retorno
+
+**Status:** 200
+
+**Corpo:** Array de [Student](https://github.com/projeto-spider/labes-2019/wiki/API:-Student)
