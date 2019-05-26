@@ -24,6 +24,7 @@ mailingList | 'none', 'active', 'graduating', 'concluding', 'forming' | Lista de
 
 ## Flags
 
+* Aluno Ativo (isActive): ativo, formando ou graduando.
 * Aluno Concluinte (isConcluding): concluiu o curso.
 * Aluno Formando (isForming): próximo de concluir o curso porém não está 100% integralizado.
 * Aluno Graduando Não Apto (isGraduating, isFit = false): próximo de concluir o curso, está 100% integralizado, mas não entregou todos os documentos necessários.
