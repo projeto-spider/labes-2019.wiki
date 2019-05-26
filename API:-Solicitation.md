@@ -1,4 +1,3 @@
-# API: Solicitation
 ## Descrição
 Solicitações para entrar na lista de e-mail
 
