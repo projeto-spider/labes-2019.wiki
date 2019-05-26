@@ -10,7 +10,7 @@
 
 **`email`**: Endereço de correio eletrônico.
 
-**`registrationNumber`**: Número de Matrícula.
+**`registrationNumber`**: Número de Matrícula. (Opcional)
 
 ### Retorno
 
