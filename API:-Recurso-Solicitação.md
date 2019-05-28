@@ -12,6 +12,8 @@
 
 **`registrationNumber`**: Número de Matrícula. (Opcional)
 
+**`type`**: Lista de e-mail.
+
 ### Retorno
 
 **Status:** 201
@@ -21,10 +23,11 @@
 * `name`: String
 * `email`: String
 * `registrationNumber`: String
+* `type`: String
 
 ### Exceções
 
 Código | Descrição
 -|-
-INVALID_REQUEST | `name` ou `email` não fornecidos.
+INVALID_REQUEST | `name`, `email` ou `type` não fornecidos.
 UNPROCESSABLE_ENTITY | `email` e-mail duplicado ou `registrationNumber` inválido.
