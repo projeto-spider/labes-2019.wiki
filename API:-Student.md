@@ -20,7 +20,9 @@ isGraduating | Boolean | Se o aluno é graduando
 academicHighlight | Boolean | Se o aluno é destaque acadêmico
 cancelled | Boolean | Se o aluno cancelou sua matrícula
 prescribed | Boolean | Se o aluno está prescrito
-mailingList | 'none', 'active', 'graduating', 'concluding', 'forming' | Lista de email do Google do aluno
+mailingList | 'none', 'active', 'concluding' | Lista de email do Google do aluno em que **ele já está**.
+mailingListToRemove | 'none', 'active', 'concluding' | Lista de email do Google do aluno em que **ele não deveria estar**.
+mailingListToAdd | 'none', 'active', 'concluding' | Lista de email do Google do aluno em que **ele deveria estar**.
 
 ## Flags
 
@@ -34,3 +36,5 @@ mailingList | 'none', 'active', 'graduating', 'concluding', 'forming' | Lista de
 
 * 100% integralizado significa que ele não tem nenhuma dependência (matéria faltando).
 * O SIGAA não diz se o aluno é apto ou não, isso vem da ferramenta.
+* Suponhamos que a `mailingList` é `active` e `mailingListToRemove` também. Significa que o usuário deve remover da lista de ativos (também conhecida como lista principal) e ambos os dados virarão `none`.
+* Suponhamos que `mailingList` é `none` e `mailingListToAdd` é `active`. Significa que o usuário deverá ser adicionado na lista principal.
