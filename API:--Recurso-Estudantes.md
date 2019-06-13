@@ -6,6 +6,7 @@
 
 ### Implementa
 
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
 * [API: Cabeçalhos de Paginação](https://github.com/projeto-spider/labes-2019/wiki/API:-Cabe%C3%A7alhos-de-Pagina%C3%A7%C3%A3o)
 
 ### Query String
@@ -41,6 +42,10 @@ mailingList | [User#mailingList](https://github.com/projeto-spider/labes-2019/wi
 
 **URL:** `/api/students/:id`
 
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+
 ### Parâmetros do URL
 
 **`id`**: Chave primária do estudante.
@@ -57,6 +62,10 @@ mailingList | [User#mailingList](https://github.com/projeto-spider/labes-2019/wi
 
 **URL:** `/api/students/?sort=parameter&order=disposition`
 
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+
 ### Parâmetros do URL
 
 **`parameter`**: name para ordenar pelo nome ou registrationNumber para ordenar pela matrícula.
@@ -68,3 +77,61 @@ mailingList | [User#mailingList](https://github.com/projeto-spider/labes-2019/wi
 **Status:** 200
 
 **Corpo:** Array de [Student](https://github.com/projeto-spider/labes-2019/wiki/API:-Student)
+
+## Ver mudanças de listas de email
+
+**Método:** `GET`
+
+**URL:** `/api/students/email-changes?mailingList=?`
+
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+
+### Parâmetros do URL
+
+**`mailingList`**: `active`, `concluding`, `freshman`.
+
+### Retorno
+
+**Status:** 200
+
+**Corpo:**
+
+```json
+{
+	"additions": [
+		{ "name": "Nome", "email": "email@example.com"}
+	],
+	"deletions": [
+		{ "name": "Nome", "email": "email@example.com"}
+	]
+}
+```
+
+## Salvar mudanças de listas de email
+
+**Método:** `POST`
+
+**URL:** `/api/students/update-mailing-list`
+
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+
+### Corpo
+
+**`mailingList`**: `active`, `concluding`, `freshman`.
+
+### Retorno
+
+**Status:** 200
+
+**Corpo:**
+
+```json
+{
+	"additions": 10,
+	"deletions": 5
+}
+```
