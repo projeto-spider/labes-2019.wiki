@@ -7,6 +7,7 @@ Defesa de TCC.
 Nome | Tipo | Descrição
 -|-|-
 id | Number | Identificador
+userId | Number | Identificador do professor que enviou.
 course | 'cbcc','cbsi' | Curso do aluno
 registrationNumbers| String | Matrículas separadas por vírgula
 students| String | Nomes dos estudantes separados por vírgula
@@ -31,3 +32,7 @@ evaluator3Type | 'internal', 'external' | Se ele é da FACOMP ou não
 evaluator3Name | String | Nome do avaliador 3 (optional)
 evaluator3Title | 'doctor', 'master', 'other' | Título do avaliador 3 (optional)
 evaluator3Type | 'internal', 'external' | Se ele é da FACOMP ou não (optional)
+
+## Observações
+
+* Para criar uma Defense, você não envia o userId, ele é automático baseado no login.
