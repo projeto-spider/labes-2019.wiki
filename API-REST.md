@@ -15,3 +15,4 @@ URL Base	|	Descrição
 
 * [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
 * [Student](https://github.com/projeto-spider/labes-2019/wiki/API:-Student)
+* [Defense](https://github.com/projeto-spider/labes-2019/wiki/API:-Defense)
