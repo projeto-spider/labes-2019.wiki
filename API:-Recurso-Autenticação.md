@@ -6,9 +6,9 @@
 
 ### Corpo
 
-**`username`**: Nome de usuário.
+- **`username`**: Nome de usuário.
 
-**`password`**: Senha.
+- **`password`**: Senha.
 
 ### Retorno
 
