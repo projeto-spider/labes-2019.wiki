@@ -4,11 +4,15 @@
 
 **URL:** `/api/auth`
 
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+
 ### Corpo
 
-- **`username`**: Nome de usuário.
+**`username`**: Nome de usuário.
 
-- **`password`**: Senha.
+**`password`**: Senha.
 
 ### Retorno
 
@@ -32,9 +36,9 @@ INVALID_CREDENTIALS | `username` ou `password` inválidos.
 
 **URL:** `/api/auth`
 
-### Implementa
+### Parâmetros do URL
 
-* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+**`id`**: Chave primária do estudante.
 
 ### Retorno
 
