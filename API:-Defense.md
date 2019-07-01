@@ -9,8 +9,9 @@ Nome | Tipo | Descrição
 id | Number | Identificador
 userId | Number | Identificador do professor que enviou.
 course | 'cbcc','cbsi' | Curso do aluno
+status | 'pending','accepted','done' | Status da defesa
 registrationNumbers| String | Matrículas separadas por vírgula
-students| String | Nomes dos estudantes separados por vírgula
+students | String | Nomes dos estudantes separados por vírgula
 local | String | Locação da defesa
 date| Date| Data (optional)
 time | Time | Hora (optional)
