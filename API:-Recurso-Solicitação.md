@@ -4,6 +4,11 @@
 
 **URL:** `/api/solicitations`
 
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+* [API: Requer Validação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Valida%C3%A7%C3%A3o)
+
 ### Corpo
 
 **`name`**: Nome de usuário.
