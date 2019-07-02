@@ -36,4 +36,4 @@ evaluator3Type | 'internal', 'external' | Se ele é da FACOMP ou não (optional)
 
 ## Observações
 
-* Para criar uma Defense, você não envia o userId, ele é automático baseado no login.
+* Para criar uma Defense, você não envia o userId, ele é automático baseado no login, assim como o status que sempre é inciado com 'pending'.
