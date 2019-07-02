@@ -10,7 +10,7 @@
 ## Acessando componentes de serviços
 Há um canal comum para os usos do serviços: `this.$services`
 Esse comando cria todos os serviços mencionados. Para selecionar um deles basta digitar
-`this.$services.students`, por exemplo.
+`this.$services.students`, por exemplo. Para buscar um aluno use `this.$services.students.fetch(studentId)`, por exemplo.
 
 ## Descrição de funções de serviço comuns
 Há funções comuns nos serviços providos pela interface. Todas as funções retornam `Promises`.
