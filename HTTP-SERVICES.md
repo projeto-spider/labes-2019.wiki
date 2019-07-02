@@ -25,7 +25,7 @@ Há funções comuns nos serviços providos pela interface. Todas as funções r
 |`destroy(objectId :number)`|Deleta um objeto de entidade|
 
 ## Funções disponíveis para cada entidade
-# students
+### students
 - `fetch(id)`
 - `fetchPage(params)`
 - `fetchEmailChanges(mailingList)`
@@ -33,13 +33,13 @@ Há funções comuns nos serviços providos pela interface. Todas as funções r
 - `updateEmailChanges(mailingList)`
 - `importFromCsv(payload)`
 
-# documents
+### documents
 - `fetch(studentId, documentId)`
 - `fetchAll(studentId)`
 - `update(studentId, documentId, params)`
 - `destroy(studentId, documentId)`
 
-# subjects
+### subjects
 - `fetch(subjectId)`
 - `fetchPage(page)`
 - `fetchAll()`
@@ -47,23 +47,23 @@ Há funções comuns nos serviços providos pela interface. Todas as funções r
 - `update(subjectId, params)`
 - `destroy(subjectId)`
 
-# pendencies
+### pendencies
 - `export default function makePendenciesServices(axios)`
 - `fetch(studentId, subjectId)`
 - `fetchAll(studentId)`
 - `update(studentId, subjectId, params)`
 
-# defenses
+### defenses
 - `fetchPage(params)`
 - `fetchAll()`
 - `create(params)`
 - `update(subjectId, params)`
 - `destroy(subjectId)`
 
-# solicitations
+### solicitations
 - `create(params)`
 
-# users
+### users
 - `fetch(userId)`
 - `fetchPage(page)`
 - `create(params)`
