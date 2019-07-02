@@ -48,7 +48,6 @@ Há funções comuns nos serviços providos pela interface. Todas as funções r
 - `destroy(subjectId)`
 
 ### pendencies
-- `export default function makePendenciesServices(axios)`
 - `fetch(studentId, subjectId)`
 - `fetchAll(studentId)`
 - `update(studentId, subjectId, params)`
