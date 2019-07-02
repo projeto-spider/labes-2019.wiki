@@ -4,7 +4,7 @@ Rotas com esta característica podem validar os parâmetros e/ou o body passados
 
 ## Exceções
 
-Código | Descrição
--|-
-INVALID_PARAM | Parâmetro informado a rota é desconhecido
-INVALID_BODY | Propriedade do body informado é desconhecida
+Código | Conteúdo | Descrição
+-|-|-
+code | INVALID_QUERY \| INVALID_BODY | Informa se o erro de parâmetro é na query ou no body
+invalidParams | ['param1','param1',...] | Lista com parâmetros desconhecidos
