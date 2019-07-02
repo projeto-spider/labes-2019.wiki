@@ -92,3 +92,20 @@ UNPROCESSABLE_ENTITY | Quando a disciplina já existe
 **Status:** 200
 
 **Corpo:** [Subject](https://github.com/projeto-spider/labes-2019/wiki/API:-Subject)
+
+## Deleta disciplina
+
+**Método:** `DEL`
+
+**URL:** `/api/subjects/:id`
+
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+* [API: Requer Validação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Valida%C3%A7%C3%A3o)
+
+### Retorno
+
+**Status:** 200
+
+**Corpo:** {}
