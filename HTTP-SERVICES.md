@@ -18,7 +18,7 @@ Há funções comuns nos serviços providos pela interface. Todas as funções r
 |Função|Descricão|
 |------|---------|
 |`fetch(objectId :number)`|Pesquisa por um objeto de entidade|
-|`fetchPage(page :number)` ou `fetchParams(params :object)`|Pesquisa por um conjunto de objetos de entidade, tal que: `page` é o número de uma página e `params` é um objeto que pode incluir várias chaves de pesquisa, incluindo a página (padrão: page = 1)|
+|`fetchPage(page :number)` ou `fetchParams(params :object)`|Pesquisa por um conjunto de objetos de entidade, tal que: `page` é o número de uma página e `params` é um objeto que pode incluir várias chaves de pesquisa, incluindo a página (padrão: page = 1 e order = 'asc')|
 |`fetchAll()`|Pesquisa por todos os objetos de uma entidade sem paginação|
 |`create(params :object)`|Cria um objeto de uma entidade. Neste caso `params` é o objeto com parâmetros a ser enviado no corpo da requisição|
 |`update(objectId :number, params :object)`|Atualiza um objeto de entidade. Note que o `id` do objeto não deve vir em `params`|
