@@ -63,3 +63,24 @@
 **Status:** 201
 
 **Corpo:** [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
+
+## Atualiza usuário
+
+**Método:** `PUT`
+
+**URL:** `/api/users/:id`
+
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+* [API: Requer Validação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Valida%C3%A7%C3%A3o)
+
+### Corpo
+
+**`password`**: Senha.
+
+### Retorno
+
+**Status:** 200
+
+**Corpo:** [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
