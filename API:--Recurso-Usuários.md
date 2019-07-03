@@ -84,3 +84,8 @@
 **Status:** 200
 
 **Corpo:** [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
+
+## Exceções
+Código | Descrição
+-|-
+FORBIDDEN | Pode ocorrer se um professor tentar atualizar uma senha que não seja a sua
