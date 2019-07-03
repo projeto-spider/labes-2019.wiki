@@ -7,6 +7,7 @@ URL Base	|	Descrição
 [/api/solicitations](https://github.com/projeto-spider/labes-2019/wiki/API:-Recurso-Solicita%C3%A7%C3%A3o) | Solicitações para entrar na lista de e-mail
 [/api/students](https://github.com/projeto-spider/labes-2019/wiki/API:--Recurso-Estudantes)	|	Estudantes
 [/api/users](https://github.com/projeto-spider/labes-2019/wiki/API:--Recurso-Usu%C3%A1rios)	|	Usuários da plataforma (administradores e professores)
+[/api/subject](https://github.com/projeto-spider/labes-2019/wiki/API:-Recurso-Subject) | Disciplinas
 
 ## Interfaces
 
@@ -19,4 +20,5 @@ URL Base	|	Descrição
 * [Defense](https://github.com/projeto-spider/labes-2019/wiki/API:-Defense)
 * [Solicitation](https://github.com/projeto-spider/labes-2019/wiki/API:-Solicitation)
 * [Student](https://github.com/projeto-spider/labes-2019/wiki/API:-Student)
+* [Subject](https://github.com/projeto-spider/labes-2019/wiki/API:-Subject)
 * [User](https://github.com/projeto-spider/labes-2019/wiki/API:-User)
