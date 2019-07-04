@@ -19,6 +19,10 @@ Objecto no formato [Defense](https://github.com/projeto-spider/labes-2019/wiki/A
 
 **Corpo:** [Defense](https://github.com/projeto-spider/labes-2019/wiki/API:-Defense)
 
+### Exceções
+Código | Descrição
+-|-
+INVALID_REQUEST | Quando um dos campos obrigatórios não é informado
 
 ## Salvar mudanças de defesas de TCC
 
