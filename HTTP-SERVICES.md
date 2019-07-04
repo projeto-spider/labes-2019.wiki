@@ -25,19 +25,34 @@ Há funções comuns nos serviços providos pela interface. Todas as funções r
 |`destroy(objectId :number)`|Deleta um objeto de entidade|
 
 ## Funções disponíveis para cada entidade
+### pendencies
+- `fetch(studentId, subjectId)`
+- `fetchAll(studentId)`
+- `update(studentId, studentSubjectPendencies)`
+
+### solicitations
+- `create(params)`
+
+### documents
+- `fetch(studentId, documentId)`
+- `fetchAll(studentId)`
+- `create(studentId, params)`
+- `destroy(studentId, documentId)`
+
 ### students
 - `fetch(id)`
 - `fetchPage(params)`
 - `fetchEmailChanges(mailingList)`
 - `update(studentId, params)`
-- `updateEmailChanges(mailingList)`
-- `importFromCsv(payload)`
+- `updateAcademicHighlight(studentId)`
+- `updateEmailChanges(studentsIdList, mailingList, isAdditionOperation)`
+- `importFromCsv(studentCsv)`
 
-### documents
-- `fetch(studentId, documentId)`
-- `fetchAll(studentId)`
-- `update(studentId, documentId, params)`
-- `destroy(studentId, documentId)`
+### users
+- `fetch(userId)`
+- `fetchPage(page)`
+- `login(username, password)`
+- `create(params)`
 
 ### subjects
 - `fetch(subjectId)`
@@ -47,22 +62,9 @@ Há funções comuns nos serviços providos pela interface. Todas as funções r
 - `update(subjectId, params)`
 - `destroy(subjectId)`
 
-### pendencies
-- `fetch(studentId, subjectId)`
-- `fetchAll(studentId)`
-- `update(studentId, subjectId, params)`
-
 ### defenses
 - `fetchPage(params)`
 - `fetchAll()`
 - `create(params)`
-- `update(subjectId, params)`
+- `update(defenseId, params)`
 - `destroy(subjectId)`
-
-### solicitations
-- `create(params)`
-
-### users
-- `fetch(userId)`
-- `fetchPage(page)`
-- `create(params)`
