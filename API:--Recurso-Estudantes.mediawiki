@@ -100,12 +100,22 @@ mailingList | [User#mailingList](https://github.com/projeto-spider/labes-2019/wi
 
 ```json
 {
-	"additions": [
-		{ "id": "identificador", "name": "Nome", "email": "email@example.com","type":"student|solicitation"}
-	],
-	"deletions": [
-		{ "id": "identificador", "name": "Nome", "email": "email@example.com","type":"student|solicitation"}
-	]
+  "additions": [
+    {
+      "id": "identificador",
+      "name": "Nome",
+      "email": "email@example.com",
+      "type":"student|solicitation"
+    }
+  ],
+  "deletions": [
+    {
+      "id": "identificador",
+      "name": "Nome",
+      "email": "email@example.com",
+      "type":"student|solicitation"
+    }
+  ]
 }
 ```
 
