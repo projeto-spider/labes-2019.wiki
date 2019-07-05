@@ -17,6 +17,7 @@ isConcluding | Boolean | Se o aluno é concluinte
 isActive | Boolean | Se o aluno é ativo
 isForming | Boolean | Se o aluno é formando
 isGraduating | Boolean | Se o aluno é graduando
+missingCollation | Boolean | Se o aluno não compareceu na colação de grau (leia as observações)
 academicHighlight | Boolean | Se o aluno é destaque acadêmico
 cancelled | Boolean | Se o aluno cancelou sua matrícula
 prescribed | Boolean | Se o aluno está prescrito
@@ -38,3 +39,4 @@ mailingListToAdd | 'none', 'active', 'concluding' | Lista de email do Google do 
 * O SIGAA não diz se o aluno é apto ou não, isso vem da ferramenta.
 * Suponhamos que a `mailingList` é `active` e `mailingListToRemove` também. Significa que o usuário deve remover da lista de ativos (também conhecida como lista principal) e ambos os dados virarão `none`.
 * Suponhamos que `mailingList` é `none` e `mailingListToAdd` é `active`. Significa que o usuário deverá ser adicionado na lista principal.
+* Apenas graduandos e concluintes podem usar missingCollation. **Por requisito**, ter missingCollation faz você ser forçado como graduando então mesmo se você tiver sido concluinte ou o CSV do SIGAA dizer isso, você é forçado como graduando. 
