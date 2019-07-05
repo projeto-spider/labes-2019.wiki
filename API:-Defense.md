@@ -33,7 +33,10 @@ evaluator3Type | 'internal', 'external' | Se ele é da FACOMP ou não
 evaluator3Name | String | Nome do avaliador 3 (optional)
 evaluator3Title | 'doctor', 'master', 'other' | Título do avaliador 3 (optional)
 evaluator3Type | 'internal', 'external' | Se ele é da FACOMP ou não (optional)
+passed | booleano | Se o aluno foi aprovado (optional)
+grade | float | nota da avaliação do tcc (optional com excessão)
 
 ## Observações
 
 * Para criar uma Defense, você não envia o userId, ele é automático baseado no login, assim como o status que sempre é inciado com 'pending'.
+* O campo grade é opcional apenas caso o status não seja done
