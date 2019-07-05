@@ -39,4 +39,4 @@ mailingListToAdd | 'none', 'active', 'concluding' | Lista de email do Google do 
 * O SIGAA não diz se o aluno é apto ou não, isso vem da ferramenta.
 * Suponhamos que a `mailingList` é `active` e `mailingListToRemove` também. Significa que o usuário deve remover da lista de ativos (também conhecida como lista principal) e ambos os dados virarão `none`.
 * Suponhamos que `mailingList` é `none` e `mailingListToAdd` é `active`. Significa que o usuário deverá ser adicionado na lista principal.
-* Apenas graduandos e concluintes podem usar missingCollation. **Por requisito**, ter missingCollation faz você ser forçado como graduando então mesmo se você tiver sido concluinte ou o CSV do SIGAA dizer isso, você é forçado como graduando. 
+* Apenas graduandos e concluintes podem usar `missingCollation`. **Por requisito**, ter `missingCollation` faz você ser forçado como graduando então mesmo se você tiver sido concluinte ou o CSV do SIGAA dizer isso, você é forçado como graduando. 
