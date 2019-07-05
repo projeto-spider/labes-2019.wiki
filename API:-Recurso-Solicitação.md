@@ -40,5 +40,5 @@
 
 Código | Descrição
 -|-
-INVALID_REQUEST | `name`, `email` ou `type` não fornecidos.
+INVALID_REQUEST | `name`, `email`, `type`, `course` ou `admissionType` não fornecidos.
 UNPROCESSABLE_ENTITY | `email` e-mail duplicado ou `registrationNumber` inválido.
