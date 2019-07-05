@@ -122,6 +122,9 @@ mailingList | [User#mailingList](https://github.com/projeto-spider/labes-2019/wi
 ### Corpo
 
 **`mailingList`**: `active`, `concluding`, `freshman`.
+**`type`**: `add`, `remove`
+**`studentIds`**: Array com identificadores dos estudantes
+**`solicitationIds`**: Array com identificadores das solicitações
 
 ### Retorno
 
