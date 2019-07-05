@@ -19,6 +19,10 @@
 
 **`type`**: Lista de e-mail.
 
+**`course`**: Curso.
+
+**`admissionType`**: Forma de Ingresso.
+
 ### Retorno
 
 **Status:** 201
@@ -29,6 +33,8 @@
 * `email`: String
 * `registrationNumber`: String
 * `type`: String
+* `course`: enum:['cbcc', 'cbsi', 'other']
+* `admissionType`: enum:['psufpa', 'sisu', 'other']
 
 ### Exceções
 
