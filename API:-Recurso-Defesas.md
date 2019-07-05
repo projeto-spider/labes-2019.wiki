@@ -45,6 +45,10 @@ Objecto no formato [Defense](https://github.com/projeto-spider/labes-2019/wiki/A
 
 **Corpo:** [Defense](https://github.com/projeto-spider/labes-2019/wiki/API:-Defense)
 
+### Exceções
+Código | Descrição
+-|-
+MISSING_GRADE | Quando o status é alterado para 'done' mas a defesa não tem nota
 
 ## Listar defesas de TCC
 
