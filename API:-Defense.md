@@ -34,7 +34,7 @@ evaluator3Name | String | Nome do avaliador 3 (optional)
 evaluator3Title | 'doctor', 'master', 'other' | Título do avaliador 3 (optional)
 evaluator3Type | 'internal', 'external' | Se ele é da FACOMP ou não (optional)
 passed | booleano | Se o aluno foi aprovado (optional)
-grade | float | nota da avaliação do tcc (optional com excessão)
+grade | float | nota da avaliação do tcc (optional with exception)
 
 ## Observações
 
