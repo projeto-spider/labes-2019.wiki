@@ -152,3 +152,39 @@ noDefense | Boolean | Quando true, retorna apenas alunos sem defesa.
 	"deletions": 5
 }
 ```
+
+**Método:** `GET`
+
+**URL:** `/api/students/:id/concluding-certificate`
+
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+
+### Parâmetros do URL
+
+**`id`**: Chave primária do estudante.
+
+### Retorno
+
+**Status:** 200
+
+**Corpo:** Stream (pdf)
+
+**Método:** `GET`
+
+**URL:** `/api/students/:course/attendance-register`
+
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+
+### Parâmetros do URL
+
+**`course`**: [User#course](https://github.com/projeto-spider/labes-2019/wiki/API:-User).
+
+### Retorno
+
+**Status:** 200
+
+**Corpo:** Stream (pdf)
