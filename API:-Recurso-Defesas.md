@@ -74,3 +74,22 @@ MISSING_GRADE | Quando o status é alterado para 'done' mas a defesa não tem no
 **Status:** 200
 
 **Corpo:** Array de [Defense](https://github.com/projeto-spider/labes-2019/wiki/API:-Defense)
+
+## Deleta defesa
+
+**Método:** `DEL`
+
+**URL:** `/api/defenses/:id`
+
+Não funciona com defesas com `status === 'done'`.
+
+### Implementa
+
+* [API: Requer Autenticação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Autentica%C3%A7%C3%A3o)
+* [API: Requer Validação](https://github.com/projeto-spider/labes-2019/wiki/API:-Requer-Valida%C3%A7%C3%A3o)
+
+### Retorno
+
+**Status:** 204
+
+**Corpo:** {}
