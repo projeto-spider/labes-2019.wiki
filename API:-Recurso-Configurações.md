@@ -15,16 +15,9 @@
 
 ### Retorno
 
-**Status:** 200
+**Status:** 200 | 404
 
 **Corpo:** [Setting](https://github.com/projeto-spider/labes-2019/wiki/API:-Setting)
-
-Ou
-
-**Status:** 204.
-
-**Corpo:** vazio.
-
 
 ## Criar ou Atualizar uma Configuração
 
