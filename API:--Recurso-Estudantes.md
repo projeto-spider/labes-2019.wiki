@@ -29,6 +29,7 @@ academicHighlight | Boolean | Busca por destaques acadêmicos | 0, 1
 cancelled | Boolean | Busca por alunos cancelados | 0, 1
 prescribed | Boolean | Busca por alunos prescritos | 1
 mailingList | [User#mailingList](https://github.com/projeto-spider/labes-2019/wiki/API:-User) | Busca por lista de email | 'active', 'graduating'...
+noDefense | Boolean | Quando true, retorna apenas alunos sem defesa.
 
 ### Retorno
 
