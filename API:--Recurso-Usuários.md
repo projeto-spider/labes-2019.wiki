@@ -20,7 +20,7 @@
 
 **Método:** `GET`
 
-**URL:** `/api/users?username=name`
+**URL:** `/api/users?username=name&paginate=false`
 
 ### Implementa
 
@@ -32,6 +32,7 @@
 Nome | Tipo | Descrição | Exemplo
 -|-|-|-
 useranme | String | Busca por nome | '%meio%','inicio%','fim%'
+paginate | Booleano | Ignora paginação | 'false'
 
 ### Retorno
 
