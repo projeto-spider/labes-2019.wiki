@@ -18,7 +18,7 @@ registrationNumber | String | Busca por matrícula | '201504940001'
 minCrg | Number | Busca por CRG mínimo | 5
 maxCrg | Number | Busca por CRG máximo | 8
 eqCrg | Number | Busca por CRG exato | 7
-course | [Student#course](https://github.com/projeto-spider/labes-2019/wiki/API:-Student) | Busca por curso | 'cbcc' ou 'cbsi'
+course | 'cbcc' ou 'cbsi' | Busca por curso | cbcc
 email | String | Busca por email | 'foo@example.com'
 isFit | Boolean | Busca por aptidão | 0, 1
 isConcluding | Boolean | Busca por conclusão do curso | 0, 1
@@ -181,7 +181,7 @@ noDefense | Boolean | Quando true, retorna apenas alunos sem defesa.
 
 ### Parâmetros do URL
 
-**`course`**: [Student#course](https://github.com/projeto-spider/labes-2019/wiki/API:-Student): 'cbcc' ou 'cbsi'.
+**`course`**: 'cbcc' ou 'cbsi'.
 
 ### Retorno
 
